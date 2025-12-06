@@ -1,0 +1,1 @@
+Hello java  file write streamHere is file write stream from character stream
